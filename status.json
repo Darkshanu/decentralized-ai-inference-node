@@ -1,20 +1,20 @@
 {
   "node_id": "decentralized-ai-node-01",
   "node_status": "ACTIVE",
-  "block_height": 1071,
-  "total_heartbeats": 71,
+  "block_height": 1072,
+  "total_heartbeats": 72,
   "ai_inference_heartbeat": {
     "status": "HEALTHY",
     "model": "light-validator-v1",
-    "inference_hash": "2ddbc31ef02a3852",
+    "inference_hash": "78d782741ca69c16",
     "latency_ms": 42
   },
   "injective_network": {
     "network": "injective-mainnet",
     "endpoint": "https://sentry.lcd.injective.network/cosmos/base/tendermint/v1beta1/blocks/latest",
     "status": "CONNECTED",
-    "latest_block_height": 197505205,
-    "latency_ms": 749.28
+    "latest_block_height": 197571064,
+    "latency_ms": 588.66
   },
-  "timestamp_utc": "2026-12-25T04:25:07Z"
+  "timestamp_utc": "2026-12-25T15:26:04Z"
 }
